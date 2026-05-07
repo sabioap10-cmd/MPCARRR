@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAVAGEM DE CARROS</title>
+</head>
+
+<body>
+    <div class="cabeçalho">
+        <img src="./logo-icone.png" alt="imagem da logo da mpcar" class="logo-cabeçalho">
+        <a>Home</a>
+        <a>Fale Conosco</a>
+        <a>Nossos Serviços</a>
+    </div>
+    <div class="div-principal">
+        <div class="caixa-texto">
+            <img src="./mpcaar.png" alt="imagem da logo da mpcar" class="imagem-logo">
+            <p id="p1"> Seu carro não precisa só de água ele merece um renascimento sobre rodas.🚗</p>
+
+            <p> Aqui, cada lavagem é pensada como um cuidado completo não é só tirar sujeira, é devolver brilho, valor
+                e presença.✨🚗<br> Usamos técnicas modernas, produtos de qualidade e atenção em cada detalhe para que
+                seu
+                veículo saia com aparência de novo — por dentro e por fora!
+            </p>
+            <button id="button1" onclick="mostraForm()">ENTRE EM CONTATO</button>
+        </div>
+        <img src="./carro.agua.png" alt="imagem de um carro" class="imagem-carro">
+    </div>
+    <div class="caixa-video">
+        <video src="./video.lavagem.mp4" controls class="video-lavagem" autoplay loop muted></video>
+        <div class="mascara-video"></div>
+    </div>
+
+    <div class="caixa-link-whatsapp">
+        <a href="https://wa.me/5596984009373?text=Ol%C3%A1%2C%20queria%20saber%20mais%20sobre%20a%20MPCAR.%0A"
+            class="link-zap">
+            <img src="./whatsapp.png">
+        </a>
+    </div>
+
+    <div class="mascara-formulario" onclick="esconderForm()"></div>
+
+
+    <form class="formulario" action="https://formcarry.com/s/sHoA1dDb8em" method="POST" enctype="multipart/form-data">
+        <input placeholder="Seu nome" type="text" name="nome"/>
+        <input placeholder="Seu email" type="email" name="email"/>
+        <textarea placeholder="Digite Seu Problema aqui..." name="problemas"></textarea>
+        <button type="submit">Pedir Orçamento</button>
+
+
+    </form>
+
+</body>
+
+<script src="./scripts.js"></script>
+
+
+</html>

@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "mukta", sans-serif;
+}
+
+body {
+    height: 100vh;
+}
+
+button {
+    color: #ffffff;
+    background-color: #0967a0;
+    border-radius: 7px;
+    border: none;
+    width: 200px;
+    height: 40px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+p {
+    font-size: 16px;
+    color: #ffffff;
+}
+
+.imagem-logo {
+    width: 400px;
+    border: none;
+    margin-bottom: -85px;
+    margin-left: -88px;
+}
+
+.imagem-carro {
+    width: 500px;
+    border: none;
+}
+
+.caixa-texto {
+    width: 40%;
+}
+
+.div-principal {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px;
+    height: calc(100vh - 100px);
+}
+
+.caixa-video {
+    position: fixed;
+    top: 0;
+    z-index: -1;
+}
+
+video {
+    min-width: 100vw;
+    min-height: 100vh;
+}
+
+.mascara-video {
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 100%;
+
+}
+
+.cabeçalho {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    position: relative;
+    padding: 20px;
+}
+
+
+
+.cabeçalho img {
+    width: 90px;
+}
+
+.cabeçalho a {
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.cabeçalho a:hover {
+    color: #0967a0;
+    transition: 0.2s ease-in-out;
+    font-size: 27px;
+}
+
+#button1:hover {
+    box-shadow: 0 0 22px #84a8fc;
+}
+
+
+.caixa-link-whatsapp {
+    position: fixed;
+    bottom: 15px;
+    right: 12px;
+}
+
+.link-zap img {
+    width: 60px;
+    
+}
+
+.link-zap {
+    cursor: pointer;
+}
+
+form {
+    background-color: white;
+    position: fixed;
+    top: 40%;
+    left: -340px;
+
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 3px;
+    width: 350px;
+    z-index: 10;
+    transition: 0.5s left ease-in-out;
+
+}
+
+form input {
+    height: 40px;
+    padding-left: 5px;
+    border-radius: 5px;
+    border: 1px solid aquamarine;
+    outline-color: #18d80f;
+    z-index: 10;
+
+}
+
+form textarea {
+    height: 100px;
+    padding-left: 5px;
+    border-radius: 5px;
+    border: 1px solid aquamarine;
+    outline-color: #18d80f;
+    z-index: 10;
+
+}
+
+.mascara-formulario {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    z-index: 2;
+    left: 0;
+    top: 0;
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+    visibility: hidden;
+    transition: 0.5s visibility ease-in-out;
+
+}
+
+@media (max-width: 1100px) {
+    .imagem-logo {
+        display: none;
+    }
+
+    .div-principal {
+        padding: 30px;
+        flex-direction: column;
+    }
+
+    .caixa-texto {
+        width: 85%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+    }
+
+    .imagem-logo {
+        height: auto;
+        width: 80%;
+    }
+
+
+    .cabeçalho{
+        padding: 10px;
+
+
+    }
+
+    .cabeçalho img {
+width: 65px;
+
+    }
+
+.cabeçalho a {
+ font-size: 16px;
+
+}
+
+
+}
